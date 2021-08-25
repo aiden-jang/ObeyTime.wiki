@@ -2,7 +2,7 @@
 
 ObeyTime, an OpenTable clone, is an online restaurant-reservation application that allows users to search for restaurants and make reservations based on their requests.
 
-## 1. Hosting on Heroku (09/07/2021)
+### 1. Hosting on Heroku (09/07/2021)
 
 2. New account creation, login, and guest/demo login (09/08/2021, 2 days)
 * Users can sign up, sign in, log out.
