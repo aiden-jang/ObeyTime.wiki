@@ -10,7 +10,7 @@ ObeyTime, an OpenTable clone, is an online restaurant-reservation application th
 * Users can't use certain features without logging in (creating restaurants, leaving ratings/reviews, modifying/canceling reservations, favorites).
 
 ### 3. Create and search restaurants (09/10/2021, 2 days)
-* Users (Business owners) can create their restaurants.
+* Logged in users (Business owners) can create their restaurants.
 * Users can search for restaurants based on their preferences (filters).
 
 ### 4. Reservations (09/12/2021, 2 days)
