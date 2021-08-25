@@ -34,3 +34,5 @@ ObeyTime, an OpenTable clone, is an online restaurant-reservation application th
 
 ### Discover/explore
 * Users can discover and explore new restaurants.
+
+### Points for bookings and usage of site
