@@ -21,7 +21,7 @@
 | `name` | string | not null, indexed |
 | `address` | string | not null, indexed, unique |
 | `phone_number` | integer | not null, indexed, unique |
-| `owner_id` | string | not null, indexed, foreign key |
+| `owner_id` | integer | not null, indexed, foreign key |
 | `hours_of_operation` | string | not null |
 | `website` | string | not null |
 | `payment_option` | string | not null |
@@ -42,3 +42,14 @@
 * index on `cuisines`
 * index on `neighborhood`
 * index on `parking_details`
+
+## `reviews`
+| column name | data type | details |
+| :--- | --- | :--- |
+| `id` | integer | not null, primary key |
+| `owner_id` | integer | not null, indexed, foreign key |
+| `restaurant_id` | integer | not null, indexed, foreign key |
+| `title` | string | not null |
+| `body` | text | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
