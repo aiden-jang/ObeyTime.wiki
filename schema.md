@@ -53,3 +53,5 @@
 | `body` | text | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+* `owner_id` references `users`
+* `restauran_id` references `restaurans`
