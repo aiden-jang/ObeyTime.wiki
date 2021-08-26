@@ -21,6 +21,7 @@
 | `name` | string | not null |
 | `address` | string | not null, indexed, unique |
 | `phone_number` | integer | not null, indexed, unique |
+| `owner_id` | string | not null, indexed, foreign key |
 | `hours_of_operation` | string | not null |
 | `website` | string | not null |
 | `payment_option` | string | not null |
@@ -32,5 +33,6 @@
 | `description` | text | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+* index on `owner_id`
 * index on `address, unique: true`
 * index on `phone_number, unique: true`
