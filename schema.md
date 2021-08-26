@@ -26,11 +26,11 @@
 | `hours_of_operation` | string | not null |
 | `website` | string | not null |
 | `payment_option` | string | not null |
-| `price_range` | string | not null, indexed |
-| `dining_tyle` | string | not null, indexed |
-| `cuisines` | string | not null, indexed |
-| `neighborhood` | string | not null, indexed |
-| `parking_details` | string | not null, indexed |
+| `price_range` | string | not null |
+| `dining_tyle` | string | not null |
+| `cuisines` | string | not null |
+| `neighborhood` | string | not null |
+| `parking_details` | string | not null |
 | `description` | text | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
@@ -38,11 +38,7 @@
 * index on `address, unique: true`
 * index on `phone_number, unique: true`
 * index on `name`
-* index on `price_range`
-* index on `dining_tyle`
-* index on `cuisines`
-* index on `neighborhood`
-* index on `parking_details`
+
 
 ## `reviews`
 | column name | data type | details |
