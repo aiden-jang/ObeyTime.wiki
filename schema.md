@@ -18,21 +18,27 @@
 | column name | data type | details |
 | :--- | --- | :--- |
 | `id` | integer | not null, primary key |
-| `name` | string | not null |
+| `name` | string | not null, indexed |
 | `address` | string | not null, indexed, unique |
 | `phone_number` | integer | not null, indexed, unique |
 | `owner_id` | string | not null, indexed, foreign key |
 | `hours_of_operation` | string | not null |
 | `website` | string | not null |
 | `payment_option` | string | not null |
-| `price_range` | string | not null |
-| `dining_tyle` | string | not null |
-| `cuisines` | string | not null |
-| `neighborhood` | string | not null |
-| `parking_details` | string | not null |
+| `price_range` | string | not null, indexed |
+| `dining_tyle` | string | not null, indexed |
+| `cuisines` | string | not null, indexed |
+| `neighborhood` | string | not null, indexed |
+| `parking_details` | string | not null, indexed |
 | `description` | text | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * `owner_id` references `users`
 * index on `address, unique: true`
 * index on `phone_number, unique: true`
+* index on `name`
+* index on `price_range`
+* index on `dining_tyle`
+* index on `cuisines`
+* index on `neighborhood`
+* index on `parking_details`
