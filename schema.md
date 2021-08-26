@@ -19,6 +19,14 @@
 | :--- | --- | :--- |
 | `id` | integer | not null, primary key |
 | `name` | string | not null |
+| `address` | string | not null |
+| `phoneNumber` | integer | not null |
+| `hoursOfOperation` | string | not null |
+| `website` | string | not null |
+| `oaymentOption` | string | not null |
+| `dressCode` | string | not null |
+| `diningStyle` | string | not null |
+| `cuisines` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
