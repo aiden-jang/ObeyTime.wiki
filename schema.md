@@ -55,4 +55,18 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * `owner_id` references `users`
-* `restauran_id` references `restaurans`
+* `restaurant_id` references `restaurants`
+
+## `reservations`
+| column name | data type | details |
+| :--- | --- | :--- |
+| `id` | integer | not null, primary key |
+| `user_id` | integer | not null, indexed, foreign key |
+| `restaurant_id` | integer | not null, indexed, foreign key |
+| `party_size` | integer | not null |
+| `date` | date | not null |
+| `time` | time | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+* `owner_id` references `users`
+* `restaurant_id` references `restaurants`
