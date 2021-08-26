@@ -13,3 +13,10 @@
 * index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
+
+## `restaurants`
+| column name | data type | details |
+| :--- | --- | :--- |
+| `created_at` | datetime | not null |
+| `updated_at` | datetimer | not null |
+
