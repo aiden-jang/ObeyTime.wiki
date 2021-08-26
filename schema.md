@@ -33,6 +33,6 @@
 | `description` | text | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-* index on `owner_id`
+* `owner_id` references `users`
 * index on `address, unique: true`
 * index on `phone_number, unique: true`
