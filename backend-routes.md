@@ -23,7 +23,7 @@
 * `PATCH api/reviews/:id` - edit a review
 * `DELETE api/reviews/:id` - delete a review
 
-### 'reservation'
+### `reservation`
 * `POST api/reservations` - creates a reservation
 * `PATCH api/reservations/:id` - edit a reservation
 * `DELETE api/reservations/:id` - cancel a reservation
