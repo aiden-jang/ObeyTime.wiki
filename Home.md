@@ -4,9 +4,10 @@ Welcome to the ObeyTime wiki!
 
 [ObeyTime Heroku]() (TBA)
 
-+ [MVP List](mvp-list)
++ [MVP list](mvp-list)
 + [Schema](schema)
 + [Routes](routes)
 + [Sample State](sample-state)
 + [Component Hierarchy](component-hierarchy)
 + [Wireframes](wireframes)
++ [Backend routes](backend-routes)
