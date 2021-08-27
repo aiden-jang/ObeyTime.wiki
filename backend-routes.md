@@ -14,3 +14,12 @@
 * `DELETE /api/session` - log out
 
 ### `restaurants`
+* `GET /api/restaurants` - returns relevant restaurants (filtered by data/params)
+* `GET /api/restaurants/:id` - returns chirp
+* `POST /api/restaurants` - creates a restaurant
+
+### `reviews`
+* `POST api/reviews` - creates a review
+* `PATCH api/reviews/:id` - edit a review
+* `DELETE api/reviews/:id` - delete a review
+
