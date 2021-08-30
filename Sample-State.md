@@ -1,6 +1,6 @@
 ```
 {
-  "entities": {
+  entities: {
     users: {
       1: {
         id: 1,
@@ -18,31 +18,31 @@
     restaurants: {
       1: {
         id: 1,
-        name: "Hot Wings",
-        address: " 123 Wings St San Francisco CA 00000",
-        phoneNumber: 111-222-3333,
-        hours: "Monday-Sunday 11:30am - 11:30pm",
-        website: "",
-        paymentOption: "Visa, MasterCard, AMEX, DISCOVER, Apple Pay ",
-        priceRange: "Visa, MasterCard, AMEX, DISCOVER, Apple Pay ",
-        diningStyle: "",
-        cuisines: "Barbecue",
-        neighborhood: "",
-        parkingDetails: "2nd Avenue/Main st "
+        name: "Serra by Birreria",
+        address: "200 Fifth Avenue New York, NY 10010",
+        phoneNumber: (212) 725-3866,
+        hours: "Monday-Sunday 11:30am - 9:30pm",
+        website: "www.serrabybirreria.com",
+        paymentOption: "AMEX, Discover, MasterCard, Visa",
+        priceRange: "$50 and over",
+        diningStyle: "Fine Dining",
+        cuisines: "Italian, Farm-to-table, Cocktail Bar",
+        neighborhood: "Gramercy / Flatiron",
+        parkingDetails: "Street Parking"
       },
       2: {
         id: 1,
-        name: "Hot Wings",
-        address: " 123 Wings St San Francisco CA 00000",
-        phoneNumber: 111-222-3333,
-        hours: "Monday-Sunday 11:30am - 11:30pm",
-        website: "",
+        name: "Wokuni",
+        address: "327 Lexington Ave New York, NY 10016",
+        phoneNumber: 2124471212,
+        hours: "Monday-Sunday 5:00pm - 9:45pm",
+        website: "www.wokuni.com",
         paymentOption: "Visa, MasterCard, AMEX, DISCOVER, Apple Pay ",
-        priceRange: "Visa, MasterCard, AMEX, DISCOVER, Apple Pay ",
-        diningStyle: "",
-        cuisines: "Barbecue",
-        neighborhood: "",
-        parkingDetails: "2nd Avenue/Main st "
+        priceRange: "$31 to $50",
+        diningStyle: "Casual Dining",
+        cuisines: "Japanese",
+        neighborhood: "Murray Hill",
+        parkingDetails: "None"
       }
     },
     reviews: {
