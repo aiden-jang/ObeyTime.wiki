@@ -77,14 +77,14 @@
         restaurantId:4
       }
     },
-    ui: {
-      modal: true/false
-    },
-    errors: {
-      login: ["Incorrect username/password combination"],
-      signup: ["Username already taken", "Password must be at least 6 characters"]
-    },
-    session: { currentUserId: 1 }
-  }
+  },
+  ui: {
+    modal: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    signup: ["Email already taken", "Password must be at least 6 characters"]
+  },
+  session: { currentUserId: 1 }
 }
 ```
