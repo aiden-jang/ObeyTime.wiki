@@ -1,4 +1,4 @@
-`{
+```{
   entities: {
     users: {
       1: {
@@ -85,4 +85,4 @@
     signup: ["Username already taken", "Password must be at least 6 characters"]
   },
   session: { currentUserId: 1 }
-}`
+}```
