@@ -1,7 +1,7 @@
 ```
 {
-entities: {
-users: {
+  entities: {
+    users: {
       1: {
         id: 1,
         email: "bobjohnson@gmail.com",
