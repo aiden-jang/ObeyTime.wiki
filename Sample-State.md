@@ -13,7 +13,7 @@
         email: "amystone@gmail.com",
         first_name: "Amy",
         last_name: "Susan"
-      },
+      }
     },
     restaurants: {
       1: {
@@ -59,7 +59,7 @@
         rating: 3,
         userId: 1,
         restaurantId: 7
-      },
+      }
     },
     reservations: {
       1: {
@@ -76,13 +76,15 @@
         time: 5:30pm,
         restaurantId:4
       }
-    }
-  ui: {
-    modal: true/false
-  },
-  errors: {
-    login: ["Incorrect username/password combination"],
-    signup: ["Username already taken", "Password must be at least 6 characters"]
-  },
-  session: { currentUserId: 1 }
-}```
+    },
+    ui: {
+      modal: true/false
+    },
+    errors: {
+      login: ["Incorrect username/password combination"],
+      signup: ["Username already taken", "Password must be at least 6 characters"]
+    },
+    session: { currentUserId: 1 }
+  }
+}
+```
