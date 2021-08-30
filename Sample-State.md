@@ -74,9 +74,8 @@ entities: {
         date: 10-12-2021,
         time: 5:30pm,
         restaurantId:4
-      },
-    },
-  },
+      }
+    }
   ui: {
     modal: true/false
   },
