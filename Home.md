@@ -6,5 +6,7 @@ Welcome to the ObeyTime wiki!
 
 + [MVP list](mvp-list)
 + [Schema](schema)
-+ [Backend routes](backend-routes)
 + [Sample state](sample-state)
++ [Frontend routes and components](sample-state)
++ [Backend routes](backend-routes)
+
