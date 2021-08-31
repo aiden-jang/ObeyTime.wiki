@@ -5,4 +5,8 @@
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-
+* `/restaurants/:restaurantId`
+  * `RestaurantComponent`
+  * `ReviewComponent`
+* `/reservations/:reservationId`
+  * `ReservationComponent`
