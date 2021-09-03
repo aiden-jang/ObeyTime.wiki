@@ -6,7 +6,6 @@
 ## API Endpoints
 
 ### `users`
-* `GET /api/users` - returns the user profile
 * `POST /api/users` - sign up
 
 ### `session`
@@ -14,17 +13,20 @@
 * `DELETE /api/session` - log out
 
 ### `restaurants`
-* `GET /api/restaurants` - returns relevant restaurants (filtered by data/params)
-* `GET /api/restaurants/:id` - returns chirp
-* `POST /api/restaurants` - creates a restaurant
+* `GET /api/restaurants` - returns relevant restaurants (filtered by `data`/`params`)
+* `GET /api/restaurants/:id` - returns a restaurant
 
 ### `reviews`
+* `GET api/reviews` - returns reviews relevant to restaurants or users
 * `POST api/reviews` - creates a review
 * `PATCH api/reviews/:id` - edit a review
 * `DELETE api/reviews/:id` - delete a review
 
-### `reservation`
+### `reservations`
+* `GET api/reservations` - returns (both previous/upcoming) reservations relevant to users.
 * `POST api/reservations` - creates a reservation
 * `PATCH api/reservations/:id` - edit a reservation
 * `DELETE api/reservations/:id` - cancel a reservation
+
+### `favorites`
 
