@@ -11,9 +11,10 @@
       },
       2: {
         id: 2,
-        email: "amystone@gmail.com",
+        email: "amysusan@gmail.com",
         first_name: "Amy",
-        last_name: "Susan"
+        last_name: "Susan",
+        primary_location: "New York / Tri-State Area"
       }
     },
     restaurants: {
