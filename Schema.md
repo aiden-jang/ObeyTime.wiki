@@ -57,15 +57,20 @@
 | column_name | data_type | details |
 | :--- | --- | :--- |
 | `id` | integer | not null, primary key |
-| `owner_id` | integer | not null, indexed, foreign key |
+| `user_id` | integer | not null, indexed, foreign key |
 | `restaurant_id` | integer | not null, indexed, foreign key |
-| `title` | string | not null |
 | `body` | text | not null |
-| `rating` | integer | not null |
+| `rating_overall` | integer | not null |
+| `rating_food` | integer | not null |
+| `rating_service` | integer | not null |
+| `rating_ambience` | integer | not null |
+| `rating_value` | integer | not null |
+| `noise_level` | integer | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-* `owner_id` references `users`
+* `user_id` references `users`
 * `restaurant_id` references `restaurants`
+
 ## `favorites`
 | column_name | data_type | details |
 | :--- | --- | :--- |
