@@ -22,11 +22,10 @@
 | `address` | string | not null, indexed, unique |
 | `phone_number` | integer | not null, indexed, unique |
 | `hours` | string | not null |
-| `website` | string | not null |
 | `payment_option` | string | not null |
 | `price_range` | string | not null |
 | `dining_tyle` | string | not null |
-| `cuisines` | string | not null |
+| `cuisine` | string | not null |
 | `neighborhood` | string | not null |
 | `parking_details` | string | not null |
 | `description` | text | not null |
