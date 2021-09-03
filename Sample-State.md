@@ -50,35 +50,65 @@
     reviews: {
       1: {
         id: 1,
-        body: "Good vibe, great service!",
-        rating: 5,
         userId: 2,
-        restaurantId: 2
+        restaurantId: 2,
+        rating_overall: 5,
+        rating_food: 5,
+        rating_service: 5,
+        rating_ambience: 5,
+        rating_value: 4,
+        noise_level: 2,
+        body: "Good vibe, great service!"
       },
       2: {
         id: 2,
-        body: "Had to wait long even though I had a reservation",
-        rating: 3,
         userId: 1,
-        restaurantId: 7
+        restaurantId: 7,
+        rating_overall: 5,
+        rating_food: 5,
+        rating_service: 5,
+        rating_ambience: 5,
+        rating_value: 4,
+        noise_level: 2,
+        body: "Had to wait long even though I had a reservation"
       }
     },
     reservations: {
       1: {
         id: 1,
+        userId: 5,
+        restaurantId:2,
+        phoneNumber: 1234567890,
+        email: "thisismyemail@gmail.com",
         partySize: 2,
         date: 10-10-2021,
         time: 6:00pm,
-        restaurantId:2
+        special_request: "none"
       },
       2: {
         id: 2,
+        userId: 3,
+        restaurantId:4,
+        phoneNumber: 0987654321,
+        email: "email@gmail.com",
         partySize: 6,
         date: 10-12-2021,
-        time: 5:30pm,
-        restaurantId:4
+        time: 5:30pm
+        special_request: "A booth seat please."
       }
     },
+    favorites: {
+      1: {
+        id: 1,
+        userId: 5,
+        restaurantId: 2,
+      },
+      2: {
+        id: 2,
+        userId: 1,
+        restaurantId: 3,
+      }
+    }
   },
   ui: {
     modal: true/false
