@@ -11,11 +11,16 @@
 ---
 ### Componet Routes
 * `/`
-  * `main` 
-
-* `/users/:userId`
+  * `main`
+* `/my`
+  * `ProfileNavBar`
+* `/my/profile`
   * `ProfileComponent`
   * `ReservationIndex`
+    * `ReservationIndexItem`
+* `/my/favorites`
+  * `FavoriteIndex`
+    * `FavoriteIndexIndex`
 * `/restaurants/:restaurantId`
   * `RestaurantComponent`
   * `ReviewComponent`
@@ -24,6 +29,7 @@
 * `/reservations/new`
   * `ReservationForm`
 ---
-### Modal
+### Modals
 * Login
 * Sign Up
+* Search
