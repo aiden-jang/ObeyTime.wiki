@@ -12,6 +12,7 @@
 ## Component Routes
 * `/`
   * `main`
+
 * `/my/:userId`
   * `ProfileLinks`
 * `/my/:userId/profile`
@@ -27,9 +28,9 @@
 * `/search`
   * `RestaurantsComponent`
   * `RestaurantFilterComponent`
-  * `SearchComponent`
+
 * `/restaurants/:restaurantId`
-  * `RestaurantIndex`
+  * `RestaurantComponent`
   * `ReservationComponent`
   * `ReviewComponent`
 
