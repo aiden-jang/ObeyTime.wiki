@@ -93,7 +93,7 @@
         email: "email@gmail.com",
         partySize: 6,
         date: 10-12-2021,
-        time: 5:30pm
+        time: 5:30pm,
         special_request: "A booth seat please."
       }
     },
