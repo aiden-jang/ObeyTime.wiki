@@ -24,13 +24,13 @@
         address: "200 Fifth Avenue New York, NY 10010",
         phoneNumber: (212) 725-3866,
         hours: "Monday-Sunday 11:30am - 9:30pm",
-        website: "www.serrabybirreria.com",
         paymentOption: "AMEX, Discover, MasterCard, Visa",
         priceRange: "$50 and over",
         diningStyle: "Fine Dining",
-        cuisines: "Italian, Farm-to-table, Cocktail Bar",
+        cuisine: "Italian, Farm-to-table, Cocktail Bar",
         neighborhood: "Gramercy / Flatiron",
-        parkingDetails: "Street Parking"
+        parkingDetails: "Street Parking",
+        description: "Serra by Birreria located in NY"
       },
       2: {
         id: 1,
@@ -38,13 +38,13 @@
         address: "327 Lexington Ave New York, NY 10016",
         phoneNumber: 2124471212,
         hours: "Monday-Sunday 5:00pm - 9:45pm",
-        website: "www.wokuni.com",
         paymentOption: "Visa, MasterCard, AMEX, DISCOVER, Apple Pay ",
         priceRange: "$31 to $50",
         diningStyle: "Casual Dining",
-        cuisines: "Japanese",
+        cuisine: "Japanese",
         neighborhood: "Murray Hill",
         parkingDetails: "None"
+        description: "A Japanese restaurant"
       }
     },
     reviews: {
