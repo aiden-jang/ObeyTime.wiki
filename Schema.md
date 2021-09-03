@@ -41,16 +41,17 @@
 | `id` | integer | not null, primary key |
 | `user_id` | integer | not null, indexed, foreign key |
 | `restaurant_id` | integer | not null, indexed, foreign key |
+| `phone_number` | integer | not null |
+| `email` | string | not null |
 | `party_size` | integer | not null |
 | `end_date` | date | not null |
 | `start_date` | date | not null |
 | `time` | time | not null |
+| `special_request` | text | |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * `owner_id` references `users`
 * `restaurant_id` references `restaurants`
-
-
 
 ## `reviews`
 | column_name | data_type | details |
