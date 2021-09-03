@@ -1,4 +1,11 @@
 ## Frontend Routes
+### Componet Hiearchy
+* `Root`
+  * `App`
+    * `Header`
+    * [main_components]
+    * `Footer`
+### Componet Routes
 * `/`
   * `main` 
 * `/login`
