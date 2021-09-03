@@ -43,7 +43,7 @@
         diningStyle: "Casual Dining",
         cuisine: "Japanese",
         neighborhood: "Murray Hill",
-        parkingDetails: "None"
+        parkingDetails: "None",
         description: "A Japanese restaurant"
       }
     },
