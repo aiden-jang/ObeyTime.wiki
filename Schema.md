@@ -1,7 +1,7 @@
 # Postgres Database Schema
 
 ## `users`
-| column name | data type | details |
+| column_name | data_type | details |
 | :--- | --- | :--- |
 | `id` | integer | not null, primary key |
 | `first_name` | string | not null |
@@ -15,7 +15,7 @@
 * index on `session_token, unique: true`
 
 ## `restaurants`
-| column name | data type | details |
+| column_name | data_type | details |
 | :--- | --- | :--- |
 | `id` | integer | not null, primary key |
 | `name` | string | not null, indexed |
@@ -38,7 +38,7 @@
 
 
 ## `reviews`
-| column name | data type | details |
+| column_name | data_type | details |
 | :--- | --- | :--- |
 | `id` | integer | not null, primary key |
 | `owner_id` | integer | not null, indexed, foreign key |
@@ -52,7 +52,7 @@
 * `restaurant_id` references `restaurants`
 
 ## `reservations`
-| column name | data type | details |
+| column_name | data_type | details |
 | :--- | --- | :--- |
 | `id` | integer | not null, primary key |
 | `user_id` | integer | not null, indexed, foreign key |
@@ -67,7 +67,7 @@
 
 
 ## `favorites`
-| column name | data type | details |
+| column_name | data_type | details |
 | :--- | --- | :--- |
 | `id` | integer | not null, primary key |
 | `user_id` | integer | not null, indexed, foreign key |
