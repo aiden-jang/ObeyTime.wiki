@@ -12,10 +12,7 @@
 ### Componet Routes
 * `/`
   * `main` 
-* `/login`
-  * `SessionForm`
-* `/signup`
-  * `SessionForm`
+
 * `/users/:userId`
   * `ProfileComponent`
   * `ReservationIndex`
@@ -26,3 +23,7 @@
   * `ReservationComponent`
 * `/reservations/new`
   * `ReservationForm`
+---
+### Modal
+* `/login`
+* `/signup`
