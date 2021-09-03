@@ -13,7 +13,7 @@
 * `/`
   * `main`
 * `/my`
-  * `ProfileNavBar`
+  * `ProfileLinks`
 * `/my/profile`
   * `ProfileComponent`
   * `UpcomingReservationIndex`
@@ -24,9 +24,12 @@
   * `FavoriteIndex`
     * `FavoriteIndexIndex`
 
-
+* `/restaurants`
+  * `RestaurantsComponent`
+  * `RestaurantFilterComponent`
+  * `SearchComponent`
 * `/restaurants/:restaurantId`
-  * `RestaurantComponent`
+  * `RestaurantIndex`
   * `ReviewComponent`
 
 * `/booking/:reservationId`
