@@ -7,7 +7,7 @@
         email: "bobjohnson@gmail.com",
         first_name: "Bob",
         last_name: "Johnson",
-primary_location: "New York / Tri-State Area"
+        primary_location: "New York / Tri-State Area"
       },
       2: {
         id: 2,
