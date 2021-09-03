@@ -35,21 +35,6 @@
 * index on `address, unique: true`
 * index on `phone_number, unique: true`
 
-
-## `reviews`
-| column_name | data_type | details |
-| :--- | --- | :--- |
-| `id` | integer | not null, primary key |
-| `owner_id` | integer | not null, indexed, foreign key |
-| `restaurant_id` | integer | not null, indexed, foreign key |
-| `title` | string | not null |
-| `body` | text | not null |
-| `rating` | integer | not null |
-| `created_at` | datetime | not null |
-| `updated_at` | datetime | not null |
-* `owner_id` references `users`
-* `restaurant_id` references `restaurants`
-
 ## `reservations`
 | column_name | data_type | details |
 | :--- | --- | :--- |
@@ -66,6 +51,20 @@
 * `restaurant_id` references `restaurants`
 
 
+
+## `reviews`
+| column_name | data_type | details |
+| :--- | --- | :--- |
+| `id` | integer | not null, primary key |
+| `owner_id` | integer | not null, indexed, foreign key |
+| `restaurant_id` | integer | not null, indexed, foreign key |
+| `title` | string | not null |
+| `body` | text | not null |
+| `rating` | integer | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+* `owner_id` references `users`
+* `restaurant_id` references `restaurants`
 ## `favorites`
 | column_name | data_type | details |
 | :--- | --- | :--- |
