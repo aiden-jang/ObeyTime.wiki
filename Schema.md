@@ -1,7 +1,7 @@
 # Postgres Database Schema
 
 ## `users`
-| **column_name** | data_type | details |
+| **column_name** | data_type | **details** |
 | :--- | --- | :--- |
 | `id` | integer | not null, primary key |
 | `first_name` | string | not null |
