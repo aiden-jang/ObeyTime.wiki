@@ -59,13 +59,13 @@
 | `id` | integer | not null, primary key |
 | `user_id` | integer | not null, indexed, foreign key |
 | `restaurant_id` | integer | not null, indexed, foreign key |
-| `body` | text | not null |
 | `rating_overall` | integer | not null |
 | `rating_food` | integer | not null |
 | `rating_service` | integer | not null |
 | `rating_ambience` | integer | not null |
 | `rating_value` | integer | not null |
 | `noise_level` | integer | not null |
+| `body` | text | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * `user_id` references `users`
