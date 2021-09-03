@@ -2,7 +2,10 @@
 ### Componet Hiearchy
 * `Root`
   * `App`
-    * `Header`
+    * `NavBar`
+      * Logo
+      * Sign up/Sign in
+      * Search/Search Bar
     * [main_components]
     * `Footer`
 ### Componet Routes
