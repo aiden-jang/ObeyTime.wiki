@@ -25,5 +25,5 @@
   * `ReservationForm`
 ---
 ### Modal
-* `/login`
-* `/signup`
+* Login
+* Sign Up
