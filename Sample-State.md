@@ -5,16 +5,16 @@
       1: {
         id: 1,
         email: "bobjohnson@gmail.com",
-        first_name: "Bob",
-        last_name: "Johnson",
-        primary_location: "New York / Tri-State Area"
+        firstName: "Bob",
+        lastName: "Johnson",
+        primaryLocation: "New York / Tri-State Area"
       },
       2: {
         id: 2,
         email: "amysusan@gmail.com",
-        first_name: "Amy",
-        last_name: "Susan",
-        primary_location: "New York / Tri-State Area"
+        firstName: "Amy",
+        lastName: "Susan",
+        primaryLocation: "New York / Tri-State Area"
       }
     },
     restaurants: {
@@ -52,24 +52,24 @@
         id: 1,
         userId: 2,
         restaurantId: 2,
-        rating_overall: 5,
-        rating_food: 5,
-        rating_service: 5,
-        rating_ambience: 5,
-        rating_value: 4,
-        noise_level: 2,
+        ratingOverall: 5,
+        ratingFood: 5,
+        ratingService: 5,
+        ratingAmbience: 5,
+        ratingValue: 4,
+        noiseLevel: 2,
         body: "Good vibe, great service!"
       },
       2: {
         id: 2,
         userId: 1,
         restaurantId: 7,
-        rating_overall: 5,
-        rating_food: 5,
-        rating_service: 5,
-        rating_ambience: 5,
-        rating_value: 4,
-        noise_level: 2,
+        ratingOverall: 5,
+        ratingFood: 5,
+        ratingService: 5,
+        ratingAmbience: 5,
+        ratingValue: 4,
+        noiseLevel: 2,
         body: "Had to wait long even though I had a reservation"
       }
     },
@@ -83,7 +83,7 @@
         partySize: 2,
         date: 10-10-2021,
         time: 6:00pm,
-        special_request: "none"
+        specialRequest: "none"
       },
       2: {
         id: 2,
@@ -94,7 +94,7 @@
         partySize: 6,
         date: 10-12-2021,
         time: 5:30pm,
-        special_request: "A booth seat please."
+        specialRequest: "A booth seat please."
       }
     },
     favorites: {
