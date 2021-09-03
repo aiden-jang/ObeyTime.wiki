@@ -1,5 +1,5 @@
-## Frontend Routes
-### Componet Hiearchy
+# Frontend Routes
+## Componet Hiearchy
 * `Root`
   * `App`
     * `NavBar`
@@ -8,8 +8,8 @@
       * Search/Search Bar
     * [main_components]
     * `Footer`
----
-### Componet Routes
+
+## Component Routes
 * `/`
   * `main`
 * `/my`
@@ -28,8 +28,8 @@
   * `ReservationComponent`
 * `/reservations/new`
   * `ReservationForm`
----
-### Modals
+
+## Modals
 * Login
 * Sign Up
 * Search
