@@ -12,24 +12,25 @@
 ## Component Routes
 * `/`
   * `main`
-* `/my`
+* `/my/:userId`
   * `ProfileLinks`
-* `/my/profile`
+* `/my/:userId/profile`
   * `ProfileComponent`
   * `UpcomingReservationIndex`
     * `UpcomingReservationIndexItem`
   * `PastReservationIndex`
     * `PastReservationIndexItem`
-* `/my/favorites`
+* `/my/:userId/favorites`
   * `FavoriteIndex`
     * `FavoriteIndexIndex`
 
-* `/restaurants`
+* `/search`
   * `RestaurantsComponent`
   * `RestaurantFilterComponent`
   * `SearchComponent`
 * `/restaurants/:restaurantId`
   * `RestaurantIndex`
+  * `ReservationComponent`
   * `ReviewComponent`
 
 * `/booking/:reservationId`
