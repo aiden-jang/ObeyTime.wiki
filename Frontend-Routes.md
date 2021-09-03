@@ -8,6 +8,7 @@
       * Search/Search Bar
     * [main_components]
     * `Footer`
+---
 ### Componet Routes
 * `/`
   * `main` 
