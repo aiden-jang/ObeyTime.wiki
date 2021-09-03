@@ -16,17 +16,20 @@
   * `ProfileNavBar`
 * `/my/profile`
   * `ProfileComponent`
-  * `ReservationIndex`
-    * `ReservationIndexItem`
+  * `UpcomingReservationIndex`
+    * `UpcomingReservationIndexItem`
+  * `PastReservationIndex`
+    * `PastReservationIndexItem`
 * `/my/favorites`
   * `FavoriteIndex`
     * `FavoriteIndexIndex`
+
+
 * `/restaurants/:restaurantId`
   * `RestaurantComponent`
   * `ReviewComponent`
-* `/reservations/:reservationId`
-  * `ReservationComponent`
-* `/reservations/new`
+
+* `/booking/:reservationId`
   * `ReservationForm`
 
 ## Modals
