@@ -2,7 +2,8 @@ Welcome to the ObeyTime wiki!
 
 # ObeyTime Design Documents
 
-[ObeyTime Heroku]() (TBA)
+
+[ObeyTime Heroku](https://obeytime.herokuapp.com "ObeyTime")
 
 + [MVP list](mvp-list)
 + [Schema](schema)
